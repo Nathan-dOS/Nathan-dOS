@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1080 260" width="1080" height="260" role="img" aria-labelledby="title desc">
+  <title id="title">Ikore</title>
+  <desc id="desc">An open-source desktop workspace for AI coding agents, built in Rust. Two interlocking orbits trace the project’s double heart.</desc>
+  <defs>
+    <linearGradient id="night" x2="1" y2=".55">
+      <stop stop-color="#101d2e"/>
+      <stop offset=".65" stop-color="#081520"/>
+      <stop offset="1" stop-color="#0b1021"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop stop-color="#00d7d8" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#0bcbce" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ice" x1="0" x2="1" y1=".15" y2=".87">
+      <stop stop-color="#157aa1"/>
+      <stop offset=".37" stop-color="#66ffff"/>
+      <stop offset=".66" stop-color="#64edf4"/>
+      <stop offset="1" stop-color="#2667cc"/>
+    </linearGradient>
+    <linearGradient id="sun" x1=".28" x2=".7" y1="0" y2="1">
+      <stop stop-color="#f98355"/>
+      <stop offset=".54" stop-color="#ffe7a7"/>
+      <stop offset="1" stop-color="#feb154"/>
+    </linearGradient>
+    <pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.08" fill="#81c1ea" opacity=".23"/>
+    </pattern>
+    <clipPath id="bounds"><rect width="1080" height="260" rx="19"/></clipPath>
+    <path id="star" d="M0 -9 Q.7 -.9 8.5 0 Q.7 .9 0 9 Q-.7 .9 -8.5 0 Q-.7 -.9 0 -9Z"/>
+    <g id="point">
+      <circle r="10" fill="#34e3f7" opacity=".13"/>
+      <circle r="4" fill="#a6fbff"/>
+    </g>
+    <g id="loop">
+      <ellipse cx="-35.0" cy="-15.0" rx="131.0" ry="52.0" transform="rotate(-18.0)"/>
+      <ellipse cx="-32.2" cy="-14.9" rx="130.4" ry="53.0" transform="rotate(-19.8)"/>
+      <ellipse cx="-29.4" cy="-14.5" rx="129.9" ry="53.9" transform="rotate(-21.6)"/>
+      <ellipse cx="-26.6" cy="-13.9" rx="129.3" ry="54.9" transform="rotate(-23.4)"/>
+      <ellipse cx="-23.8" cy="-13.1" rx="128.8" ry="55.8" transform="rotate(-25.2)"/>
+      <ellipse cx="-21.0" cy="-12.1" rx="128.2" ry="56.8" transform="rotate(-27.0)"/>
+      <ellipse cx="-18.2" cy="-10.9" rx="127.6" ry="57.8" transform="rotate(-28.8)"/>
+      <ellipse cx="-15.4" cy="-9.6" rx="127.1" ry="58.7" transform="rotate(-30.6)"/>
+      <ellipse cx="-12.6" cy="-8.0" rx="126.5" ry="59.7" transform="rotate(-32.4)"/>
+      <ellipse cx="-9.8" cy="-6.4" rx="126.0" ry="60.6" transform="rotate(-34.2)"/>
+      <ellipse cx="-7.0" cy="-4.6" rx="125.4" ry="61.6" transform="rotate(-36.0)"/>
+      <ellipse cx="-4.2" cy="-2.8" rx="124.8" ry="62.6" transform="rotate(-37.8)"/>
+      <ellipse cx="-1.4" cy="-0.9" rx="124.3" ry="63.5" transform="rotate(-39.6)"/>
+      <ellipse cx="1.4" cy="0.9" rx="123.7" ry="64.5" transform="rotate(-41.4)"/>
+      <ellipse cx="4.2" cy="2.8" rx="123.2" ry="65.4" transform="rotate(-43.2)"/>
+      <ellipse cx="7.0" cy="4.6" rx="122.6" ry="66.4" transform="rotate(-45.0)"/>
+      <ellipse cx="9.8" cy="6.4" rx="122.0" ry="67.4" transform="rotate(-46.8)"/>
+      <ellipse cx="12.6" cy="8.0" rx="121.5" ry="68.3" transform="rotate(-48.6)"/>
+      <ellipse cx="15.4" cy="9.6" rx="120.9" ry="69.3" transform="rotate(-50.4)"/>
+      <ellipse cx="18.2" cy="10.9" rx="120.4" ry="70.2" transform="rotate(-52.2)"/>
+      <ellipse cx="21.0" cy="12.1" rx="119.8" ry="71.2" transform="rotate(-54.0)"/>
+      <ellipse cx="23.8" cy="13.1" rx="119.2" ry="72.2" transform="rotate(-55.8)"/>
+      <ellipse cx="26.6" cy="13.9" rx="118.7" ry="73.1" transform="rotate(-57.6)"/>
+      <ellipse cx="29.4" cy="14.5" rx="118.1" ry="74.1" transform="rotate(-59.4)"/>
+      <ellipse cx="32.2" cy="14.9" rx="117.6" ry="75.0" transform="rotate(-61.2)"/>
+      <ellipse cx="35.0" cy="15.0" rx="117.0" ry="76.0" transform="rotate(-63.0)"/>
+    </g>
+  </defs>
+  <g clip-path="url(#bounds)">
+    <rect width="1080" height="260" fill="url(#night)"/>
+    <rect width="1080" height="260" fill="url(#grid)"/>
+    <ellipse cx="792" cy="128" rx="362" ry="245" fill="url(#aura)"/>
+    <g fill="none" stroke="#4b93af" stroke-width="1">
+      <ellipse cx="821" cy="132" rx="283" ry="57" transform="rotate(-14 821 132)" stroke-dasharray="3 7" opacity=".66"/>
+      <ellipse cx="821" cy="132" rx="320" ry="97" transform="rotate(19 821 132)" opacity=".34"/>
+      <circle cx="821" cy="132" r="184" opacity=".24"/>
+      <path d="M525 132H1080 M821 0V260" stroke-dasharray="2 7" opacity=".5"/>
+    </g>
+    <g fill="none" stroke-width="1.25" opacity=".88">
+      <use xlink:href="#loop" transform="translate(737 130) scale(1 -.84)" stroke="url(#ice)"/>
+      <use xlink:href="#loop" transform="translate(895 130) scale(1 .84)" stroke="url(#ice)"/>
+      <ellipse cx="815" cy="134" rx="226" ry="43" stroke="url(#sun)" transform="rotate(-13 815 134)" stroke-width="1.7"/>
+    </g>
+    <g fill="#ffda90">
+      <use xlink:href="#star" transform="translate(598 181) scale(1.45)"/>
+      <use xlink:href="#star" transform="translate(1033 83) scale(1.65)"/>
+      <circle cx="820" cy="177" r="3.5"/>
+    </g>
+    <g fill="#cefcff">
+      <use xlink:href="#star" transform="translate(553 42) scale(.74)"/>
+      <use xlink:href="#star" transform="translate(1003 210) scale(.84)"/>
+      <use xlink:href="#star" transform="translate(824 45) scale(.64)"/>
+      <use xlink:href="#point" x="646" y="76"/>
+      <use xlink:href="#point" x="943" y="151"/>
+    </g>
+    <g font-family="Segoe UI, Helvetica Neue, Arial, sans-serif">
+      <path d="M48 49h12l5 -10 8 21 7 -16 4 5h13" fill="none" stroke="#55ebeb" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="113" y="57" fill="#71f2e5" font-size="22" font-weight="600" letter-spacing="3.5">OPEN SOURCE  /  RUST</text>
+      <text x="43" y="159" fill="#f6faff" font-size="104" font-weight="700" letter-spacing="-4">Ikore</text>
+      <text x="49" y="212" fill="#d6e5f2" font-size="32" font-weight="400">A workspace for AI coding agents</text>
+    </g>
+  </g>
+</svg>
