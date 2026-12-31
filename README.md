@@ -117,42 +117,54 @@ Messages to one person or to a group. The server keeps each message until the ap
 
 ## My stack
 
-**AI agents** that answer, search, use tools and write code<br>
+<p>
+<b>AI agents</b> that answer, search, use tools and write code<br>
 <picture>
   <source media="(max-width: 560px) and (prefers-color-scheme: dark)" srcset="assets/stack/agents-phone-dark.svg">
   <source media="(max-width: 560px)" srcset="assets/stack/agents-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack/agents-dark.svg">
   <img src="assets/stack/agents-light.svg" alt="Python, CrewAI, Gemini, Claude Code, Codex, RAG, MCP and Ollama">
 </picture>
+</p>
 
-**Web**: screens, APIs, accounts and payments<br>
+<p>
+<b>Web</b>: screens, APIs, accounts and payments<br>
 <picture>
   <source media="(max-width: 560px) and (prefers-color-scheme: dark)" srcset="assets/stack/web-phone-dark.svg">
   <source media="(max-width: 560px)" srcset="assets/stack/web-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack/web-dark.svg">
   <img src="assets/stack/web-light.svg" alt="TypeScript, React, Tailwind CSS, Node.js, Express, C#, ASP.NET Core and Stripe">
 </picture>
+</p>
 
-**Data**, from the tables to the reports<br>
+<p>
+<b>Data</b>, from the tables to the reports<br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack/data-dark.svg">
   <img src="assets/stack/data-light.svg" alt="PostgreSQL, Prisma, Supabase, SQLite and Entity Framework Core">
 </picture>
+</p>
 
-**Desktop**: native apps, like Ikore<br>
+<p>
+<b>Desktop</b>: native apps, like Ikore<br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack/desktop-dark.svg">
   <img src="assets/stack/desktop-light.svg" alt="Rust, GPUI, Tokio and Tree-sitter">
 </picture>
+</p>
 
-**Delivery**: tests, builds and deploys that run on their own<br>
+<p>
+<b>Delivery</b>: tests, builds and deploys that run on their own<br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack/delivery-dark.svg">
   <img src="assets/stack/delivery-light.svg" alt="Git, Docker, GitHub Actions, Vercel and AWS">
 </picture>
+</p>
 
-**From university**, closer to the machine<br>
+<p>
+<b>From university</b>, closer to the machine<br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack/university-dark.svg">
   <img src="assets/stack/university-light.svg" alt="Java, C, C++ and OpenGL">
 </picture>
+</p>
