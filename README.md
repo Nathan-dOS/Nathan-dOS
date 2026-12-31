@@ -119,52 +119,30 @@ Messages to one person or to a group. The server keeps each message until the ap
 
 <p>
 <b>AI agents</b> that answer, search, use tools and write code<br>
-<picture>
-  <source media="(max-width: 560px) and (prefers-color-scheme: dark)" srcset="assets/stack/agents-phone-dark.svg">
-  <source media="(max-width: 560px)" srcset="assets/stack/agents-phone-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack/agents-dark.svg">
-  <img src="assets/stack/agents-light.svg" alt="Python, CrewAI, Gemini, Claude Code, Codex, RAG, MCP and Ollama">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/agents-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stack/agents-1-light.svg"><img src="assets/stack/agents-1-any.svg" alt="Python, CrewAI, Gemini and Claude Code"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/agents-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stack/agents-2-light.svg"><img src="assets/stack/agents-2-any.svg" alt="Codex, RAG, MCP and Ollama"></picture>
 </p>
 
 <p>
 <b>Web</b>: screens, APIs, accounts and payments<br>
-<picture>
-  <source media="(max-width: 560px) and (prefers-color-scheme: dark)" srcset="assets/stack/web-phone-dark.svg">
-  <source media="(max-width: 560px)" srcset="assets/stack/web-phone-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack/web-dark.svg">
-  <img src="assets/stack/web-light.svg" alt="TypeScript, React, Tailwind CSS, Node.js, Express, C#, ASP.NET Core and Stripe">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/web-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stack/web-1-light.svg"><img src="assets/stack/web-1-any.svg" alt="TypeScript, React, Tailwind CSS and Node.js"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/web-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stack/web-2-light.svg"><img src="assets/stack/web-2-any.svg" alt="Express, C#, ASP.NET Core and Stripe"></picture>
 </p>
 
 <p>
 <b>Data</b>, from the tables to the reports<br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack/data-dark.svg">
-  <img src="assets/stack/data-light.svg" alt="PostgreSQL, Prisma, Supabase, SQLite and Entity Framework Core">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/data-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stack/data-light.svg"><img src="assets/stack/data-any.svg" alt="PostgreSQL, Prisma, Supabase, SQLite and Entity Framework Core"></picture>
 </p>
 
 <p>
 <b>Desktop</b>: native apps, like Ikore<br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack/desktop-dark.svg">
-  <img src="assets/stack/desktop-light.svg" alt="Rust, GPUI, Tokio and Tree-sitter">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/desktop-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stack/desktop-light.svg"><img src="assets/stack/desktop-any.svg" alt="Rust, GPUI, Tokio and Tree-sitter"></picture>
 </p>
 
 <p>
 <b>Delivery</b>: tests, builds and deploys that run on their own<br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack/delivery-dark.svg">
-  <img src="assets/stack/delivery-light.svg" alt="Git, Docker, GitHub Actions, Vercel and AWS">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/delivery-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stack/delivery-light.svg"><img src="assets/stack/delivery-any.svg" alt="Git, Docker, GitHub Actions, Vercel and AWS"></picture>
 </p>
 
 <p>
 <b>From university</b>, closer to the machine<br>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack/university-dark.svg">
-  <img src="assets/stack/university-light.svg" alt="Java, C, C++ and OpenGL">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack/university-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/stack/university-light.svg"><img src="assets/stack/university-any.svg" alt="Java, C, C++ and OpenGL"></picture>
 </p>
