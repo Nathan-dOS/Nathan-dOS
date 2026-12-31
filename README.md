@@ -4,8 +4,7 @@
 
 ### Full-stack developer, building with AI agents
 
-I make the agents and the products around them,<br>
-from the screen people use to the server behind it.
+I make the agents and the products around them, from the screen people use to the server behind it.
 
 Computer Science student at [UENF](https://uenf.br/portal/) · Brazil · [LinkedIn](https://www.linkedin.com/in/nathan-oliveira-santos)
 
@@ -69,7 +68,7 @@ I learn to work with agents, hands-on and in real use.
 <td width="50%" valign="top">
 <img src="assets/assistant.svg" width="100%" alt="A customer sends a voice message, the assistant answers that it is booked, and a day is marked on the calendar.">
 <br><b>AI assistant for WhatsApp and Instagram</b><br>
-It answers customers by text or by voice and books appointments on a calendar. I was the main developer, from the screens to the server.<br>
+It answers customers by text or by voice and books appointments on a calendar. I was the main developer: the screens, the server and the agents.<br>
 <sub>React · TypeScript · Node.js · Python · CrewAI · Gemini · PostgreSQL</sub>
 </td>
 <td width="50%" valign="top">
@@ -81,7 +80,9 @@ Candidates take nine behavior and reasoning tests, and the company sees what the
 </tr>
 </table>
 
-### At university, most of them in small teams
+### At university
+
+Most of these were made in small teams.
 
 <table>
 <tr>
@@ -125,7 +126,7 @@ Python · CrewAI · Gemini · Claude Code · Codex · RAG · MCP · Ollama</td>
 <tr>
 <td><b>Web</b><br>screens, APIs, accounts and payments</td>
 <td><img src="https://skillicons.dev/icons?i=ts,react,tailwind,nodejs,express,cs,dotnet" height="40" alt="TypeScript, React, Tailwind CSS, Node.js, Express, C# and .NET"><br>
-TypeScript · React · Tailwind CSS · Node.js · Express · C# · ASP.NET Core</td>
+TypeScript · React · Tailwind CSS · Node.js · Express · C# · ASP.NET Core · Stripe</td>
 </tr>
 <tr>
 <td><b>Data</b><br>from the tables to the reports</td>
