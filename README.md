@@ -117,35 +117,48 @@ Messages to one person or to a group. The server keeps each message until the ap
 
 ## My stack
 
-<table>
-<tr>
-<td width="36%"><b>AI agents</b><br>that answer, search, use tools and write code</td>
-<td><img src="assets/agents.svg" height="40" alt="Agents, search and tools"> <img src="https://skillicons.dev/icons?i=py" height="40" alt="Python"><br>
-Python · CrewAI · Gemini · Claude Code · Codex · RAG · MCP · Ollama</td>
-</tr>
-<tr>
-<td><b>Web</b><br>screens, APIs, accounts and payments</td>
-<td><img src="https://skillicons.dev/icons?i=ts,react,tailwind,nodejs,express,cs,dotnet" height="40" alt="TypeScript, React, Tailwind CSS, Node.js, Express, C# and .NET"><br>
-TypeScript · React · Tailwind CSS · Node.js · Express · C# · ASP.NET Core · Stripe</td>
-</tr>
-<tr>
-<td><b>Data</b><br>from the tables to the reports</td>
-<td><img src="https://skillicons.dev/icons?i=postgres,prisma,supabase,sqlite" height="40" alt="PostgreSQL, Prisma, Supabase and SQLite"><br>
-PostgreSQL · Prisma · Supabase · SQLite · Entity Framework Core</td>
-</tr>
-<tr>
-<td><b>Desktop</b><br>native apps, like Ikore</td>
-<td><img src="https://skillicons.dev/icons?i=rust" height="40" alt="Rust"><br>
-Rust · GPUI · Tokio · Tree-sitter</td>
-</tr>
-<tr>
-<td><b>Delivery</b><br>tests, builds and deploys that run on their own</td>
-<td><img src="https://skillicons.dev/icons?i=git,docker,githubactions,vercel,aws" height="40" alt="Git, Docker, GitHub Actions, Vercel and AWS"><br>
-Git · Docker · GitHub Actions · Vercel · AWS</td>
-</tr>
-<tr>
-<td><b>From university</b><br>closer to the machine</td>
-<td><img src="https://skillicons.dev/icons?i=java,c,cpp" height="40" alt="Java, C and C++"><br>
-Java · C · C++ · OpenGL</td>
-</tr>
-</table>
+**AI agents** that answer, search, use tools and write code
+
+<picture>
+  <source media="(max-width: 560px) and (prefers-color-scheme: dark)" srcset="assets/stack/agents-phone-dark.svg">
+  <source media="(max-width: 560px)" srcset="assets/stack/agents-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack/agents-dark.svg">
+  <img src="assets/stack/agents-light.svg" alt="Python, CrewAI, Gemini, Claude Code, Codex, RAG, MCP and Ollama">
+</picture>
+
+**Web**: screens, APIs, accounts and payments
+
+<picture>
+  <source media="(max-width: 560px) and (prefers-color-scheme: dark)" srcset="assets/stack/web-phone-dark.svg">
+  <source media="(max-width: 560px)" srcset="assets/stack/web-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack/web-dark.svg">
+  <img src="assets/stack/web-light.svg" alt="TypeScript, React, Tailwind CSS, Node.js, Express, C#, ASP.NET Core and Stripe">
+</picture>
+
+**Data**, from the tables to the reports
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack/data-dark.svg">
+  <img src="assets/stack/data-light.svg" alt="PostgreSQL, Prisma, Supabase, SQLite and Entity Framework Core">
+</picture>
+
+**Desktop**: native apps, like Ikore
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack/desktop-dark.svg">
+  <img src="assets/stack/desktop-light.svg" alt="Rust, GPUI, Tokio and Tree-sitter">
+</picture>
+
+**Delivery**: tests, builds and deploys that run on their own
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack/delivery-dark.svg">
+  <img src="assets/stack/delivery-light.svg" alt="Git, Docker, GitHub Actions, Vercel and AWS">
+</picture>
+
+**From university**, closer to the machine
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack/university-dark.svg">
+  <img src="assets/stack/university-light.svg" alt="Java, C, C++ and OpenGL">
+</picture>
